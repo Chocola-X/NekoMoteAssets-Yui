@@ -1,0 +1,26 @@
+{
+  "Yui": {
+    "zh-CN": "Yui",
+    "zh-TW": "Yui",
+    "ja": "ユイ",
+    "en": "Yui"
+  },
+  "Yui/yui-origin": {
+    "zh-CN": "初始装",
+    "zh-TW": "初始裝",
+    "ja": "オリジナル",
+    "en": "Original"
+  },
+  "Yui/yui-sister": {
+    "zh-CN": "针织开衫",
+    "zh-TW": "針織開衫",
+    "ja": "カーディガン",
+    "en": "Cardigan"
+  },
+  "Yui/yui-lolita": {
+    "zh-CN": "蕾丝洋装",
+    "zh-TW": "蕾絲洋裝",
+    "ja": "レースワンピース",
+    "en": "Lace Dress"
+  }
+}
