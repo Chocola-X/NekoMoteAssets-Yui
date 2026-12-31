@@ -2,6 +2,9 @@
 
 用 [N.E.K.O.](https://github.com/Project-N-E-K-O/N.E.K.O) 随附的 Yui 做一次 [NekoMote](https://github.com/Chocola-X/NekoMote) 技术演示。这个示例展示了如何把 Live2D 模型和动作离线转换成动态壁纸，把三套服装放在同一个角色下，再为没有触摸定义的模型添加随待机动作移动的点击区域。
 
+<img width="1920" height="1080" alt="Yui-showcase" src="https://github.com/user-attachments/assets/9c99becc-1b1c-4095-94b9-5cda15934142" />
+
+
 **Yui、服装和原始动作来自上游项目。** 本示例自行选择触摸网格、编排动作和配置换装。拖动图标取自上游的 [yui-lean.png](https://github.com/Project-N-E-K-O/N.E.K.O/blob/f269b864c2961f967299bafc4aeb87e626484363/static/assets/ui/yui-lean.png)。静态背景「海风书房」为本次演示使用 AI 生成。示例不包含 N.E.K.O. 的对话、配音或其他桌宠服务。
 
 > 本项目是独立的转换实验。上游项目的署名及许可见 [NOTICE](https://github.com/Project-N-E-K-O/N.E.K.O/blob/f269b864c2961f967299bafc4aeb87e626484363/NOTICE) 和 [LICENSE](https://github.com/Project-N-E-K-O/N.E.K.O/blob/f269b864c2961f967299bafc4aeb87e626484363/LICENSE)。
